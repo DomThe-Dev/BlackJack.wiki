@@ -15,7 +15,9 @@ Having them outside main makes them accessible everywhere, and are not just boun
 
 #### The Functions
 - **result** - This function serves to display within the console what state the round is in, with there being 3 possible states: winning, losing, or drawing. The function also automatically changes the value of money, which is the player's balance, due to it using a pointer.
+
 ![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/47c5a6f9-c76a-4ea1-b7c7-7641194d00f8)
+
 - **handTotal** - This function simply calculates the total of all the cards within the player's hand. It goes through all the numbers within the hand vector in a for loop, and adds them all together, translating the Jacks, Queens, and Kings into the 10 that they count as as the hand is being counted. It then returns the hand total as an integer. This is primarily used for checking if the player has a better hand than the dealer.
 
 ![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/f91bbf53-31c8-45b6-8b65-795502d19223)
