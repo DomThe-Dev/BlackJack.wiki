@@ -46,3 +46,23 @@ After that, the player hand and dealer hand are declared as integer vectors, bec
 Following that, the player is put into another loop and asked to input a bet amount, with the loop only breaking when an acceptable number is put in. If an acceptable number is put in, then that amount is subtracted from the amount of money the player has.
 
 ![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/47472b4b-7907-453c-9f8e-026f6bdde569)
+
+Following that, the player draws 2 cards, as well as the dealer, with the first card in the dealer's hand being displayed in the console.
+
+![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/9b0c8d05-7a3a-41ff-968d-8344ddf32913)
+
+The program is then put into another loop, where the player is told all the cards within their hand, and then checked if they have gone bust. If the player is not bust, the program continues to ask them if they want to draw a card, where if they answer yes, that new card is told to them, and the loop restarts, while if they say no, the loop breaks and the program continues on.
+
+![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/d6e7bab1-5073-434d-954c-e611d4cf8b1e)
+
+Next, a loop begins while the dealer and player are not bust. This stops the dealer from playing if the player has already gone bust and lost. At the start of the loop, all the cards within the dealer's hand are displayed, and the program checks if the dealer's hand is better than the player's and it is not over 17. If either of those conditions is true, the loop breaks and the program moves on. 
+Otherwise, the dealer draws a card, and what they receive is displayed to the player in the console, and the loop repeats. 
+
+![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/bd2f761a-ff6f-4e94-a6c2-fcfdaf1a5b79)
+
+Finally, the program checks what the round condition is, and deals with the money from that.
+
+![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/09115b99-73db-45bb-80d0-2815d2d93a15)
+
+As a final note, the program outputs a new line in the console to not mix up anything in the console onto the same line. 
+The program then loops.
