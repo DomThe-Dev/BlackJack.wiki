@@ -66,3 +66,5 @@ Finally, the program checks what the round condition is, and deals with the mone
 
 As a final note, the program outputs a new line in the console to not mix up anything in the console onto the same line. 
 The program then loops.
+
+![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/e5eedc72-bef8-4b6c-be30-135980a53b71)
