@@ -68,3 +68,7 @@ As a final note, the program outputs a new line in the console to not mix up any
 The program then loops.
 
 ![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/e5eedc72-bef8-4b6c-be30-135980a53b71)
+
+## Issues Encountered
+Due to the project being so long ago, most of the issues and problems that were encountered and overcome have been completely forgotten.
+Any issues with the initial version of the game have been documented in the issues tracker on this GitHub repository.
