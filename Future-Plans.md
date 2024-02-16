@@ -1,5 +1,9 @@
 With this feature being supposed to be a long-term project, there are a few features that are already in mind, which I will consider implementing into the project. When and how I do that will be determined at a random time.
 
+## Code Revamp
+The code should be revamped to make use of classes, header files, etc, to make the program code cleaner. Furthermore, this would help with futureproofing the program, meaning that the code will not have to constantly be adjusted for future versions. 
+If the player is also turned into it's own thing, then it would make it easier to add AI and other players.
+
 ## Split Hand
 Being able to split a hand is possible in a game of BlackJack if that hand is 2 of the same card. Bets on both hands will also need to be set to work, meaning a betting revamp.
 
