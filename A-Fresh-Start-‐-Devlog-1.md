@@ -2,6 +2,7 @@
 Hello! In case you couldn't read the title, this is a development log of the BlackJack program, which will document my thought process when developing this program. Everybody says documentation is good, so I might as well get used to making it. Just so you know, this won't be too detailed, as writing down each thought would take far too long.
 
 At the very beginning, after having completed the GitHub page and uploaded all the work, I created a new branch called "beta" so that all the code that doesn't work does not mix with the main branch. Once the code in the beta branch works, I will be merging the 2, and deploying the next version of BlackJack.
+
 Anyways, following that, I commented out all the previous code, in case I need to look back at how I did something and started with, basically, a fresh project.
 
 ## The Class Issue
