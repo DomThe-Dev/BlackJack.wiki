@@ -13,6 +13,7 @@ It was not.
 No matter what I did, I could not properly split the classes into different files, and after a brief bit of googling, I decided to just carry on with all the classes in the main file and split them up later.  
 
 With that hour of my time wasted, I moved on and noticed that the dealer and the player were very similar, both sharing hands, needing to draw cards, etc. This gave me the idea to create a user class, which had a hand, a bust mechanism, and a drawing mechanism, then inheriting that class into a Player class and a Dealer class, while obviously adding in whatever else I needed.
+
 ![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/4e4efada-c4d6-4f22-a217-2f7a831415ad)
 
 ## New Drawing and Hand System
