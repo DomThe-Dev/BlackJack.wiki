@@ -17,3 +17,6 @@ With that hour of my time wasted, I moved on and noticed that the dealer and the
 ![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/4e4efada-c4d6-4f22-a217-2f7a831415ad)
 
 ## New Drawing and Hand System
+I quickly added in the vector hand, and a boolean to determine whether the user is bust. I then moved on to one of the most important functions in this class: the draw function.
+### Draw
+I simply copied over the code from the previous version, but altered it so that it only takes the amount, and edits the `hand` that is present within the class, which will allow me to write code such as `player1.draw(2);`.
