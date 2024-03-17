@@ -6,5 +6,7 @@ Anyways, following that, I commented out all the previous code, in case I need t
 
 ## The Class Issue
 My first course of action was to start using classes for the program, rather than just variables. Thinking back now to the sheer amount of variables is practically sickening. Anyways, like the silly person I am, I thought it would be simple to split the code up into different .cpp files and header files.
+
 It was not.
+
 No matter what I did, I could not properly split the classes into different files, and after a brief bit of googling, I decided to just carry on with all the classes in the main file and split them up later. 
