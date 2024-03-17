@@ -20,3 +20,11 @@ With that hour of my time wasted, I moved on and noticed that the dealer and the
 I quickly added in the vector hand, and a boolean to determine whether the user is bust. I then moved on to one of the most important functions in this class: the draw function.
 ### Draw
 I simply copied over the code from the previous version, but altered it so that it only takes the amount, and edits the `hand` that is present within the class, which will allow me to write code such as `player1.draw(2);`.
+
+![image](https://github.com/DomThe-Dev/BlackJack/assets/122572944/ef9f6005-8c5b-4e50-9bd3-ee3af9781ee8)
+
+other than that, the code is the same, with the hand vector receiving a new random number between 2 and 14, including 2 and 14. You may be wondering why, and the answer is rather simple.
+
+To make things simple, if the hand is simple enough, I can just go through the entire hand vector and add everything up, seeing as the cards 2 - 10 are worth exactly what they are. The Jack, the Queen, and the Ace will have to be different, however.
+
+When you are playing BlackJack, if you draw an ace, you practically always consider it as an 11 first, and then a 1 if you go over a total of 21, since an Ace is both a 1 and an 11. This means that by default, an ace will be worth 11 in the hand, and will be changed to a 1 when needed.
